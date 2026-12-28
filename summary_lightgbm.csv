@@ -1,5 +1,0 @@
-model,accuracy,precision_ATTACK,recall_ATTACK,f1_ATTACK,precision_macro,recall_macro,f1_macro
-binary_no_pca,0.9992,0.9969,0.9986,0.9977,0.9983,0.999,0.9986
-binary_pca,0.9986,0.9959,0.9958,0.9959,0.9975,0.9975,0.9975
-multi_no_pca,0.9987,,,,0.8927,0.935,0.9099
-multi_pca,0.9981,,,,0.8706,0.8649,0.8631
